@@ -1,0 +1,4 @@
+id,email,body
+1,user1@example.org,This is a long comment with more than twenty words so it passes the filter and becomes chunks for database storage and testing.
+2,user2@example.com,This one should be ignored because email is not org even if it has many words in the body text for testing purposes.
+3,user3@test.org,This is another org comment with more than twenty words and it mentions python so the query can find python chunks easily.
